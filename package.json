@@ -1,0 +1,36 @@
+{
+  "name": "marketplace-image-kit",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Batch-resize product photos to every marketplace spec in one click — 100% in your browser | جهّز صور منتجاتك لكل المنصات دفعة واحدة — داخل متصفحك، بدون رفع ولا اشتراك",
+  "type": "module",
+  "author": "Ahmed Marwan <hi@ahmedqa.com> (https://ahmedqa.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ahmed1blog-dot/marketplace-image-kit.git"
+  },
+  "homepage": "https://ahmedqa.com/marketplace-image-kit/",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.0.0",
+    "@vitest/coverage-v8": "^5.0.5",
+    "typescript": "^5.8.0",
+    "vite": "^8.0.0",
+    "vitest": "^5.0.5"
+  }
+}

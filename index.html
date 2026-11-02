@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; worker-src 'self' blob:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self';" />
+  <title>مقاسات صور المتاجر | أحمد مروان</title>
+  <meta name="description" content="جهّز صور منتجاتك لكل المنصات دفعة واحدة (سلة، زد، أمازون، نون، ترينديول، Meta، Shopify) — داخل متصفحك 100% بدون رفع ولا اشتراك." />
+  <meta name="author" content="أحمد مروان" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ahmedqa.com/marketplace-image-kit/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:url" content="https://ahmedqa.com/marketplace-image-kit/" />
+  <meta property="og:title" content="مقاسات صور المتاجر | أحمد مروان" />
+  <meta property="og:description" content="جهّز صور منتجاتك لكل المنصات دفعة واحدة — داخل متصفحك، بدون رفع ولا اشتراك." />
+  <meta property="og:image" content="https://ahmedqa.com/marketplace-image-kit/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="مقاسات صور المتاجر | أحمد مروان" />
+  <meta name="twitter:description" content="جهّز صور منتجاتك لكل المنصات دفعة واحدة — داخل متصفحك، بدون رفع ولا اشتراك." />
+  <meta name="twitter:image" content="https://ahmedqa.com/marketplace-image-kit/og-image.png" />
+
+  <!-- JSON-LD: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "مقاسات صور المتاجر — Marketplace Image Kit",
+    "inLanguage": ["ar", "en"],
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web",
+    "url": "https://ahmedqa.com/marketplace-image-kit/",
+    "description": "جهّز صور منتجاتك لكل المنصات دفعة واحدة — داخل متصفحك، بدون رفع ولا اشتراك",
+    "offers": {
+      "@type": "Offer",
+      "price": 0,
+      "priceCurrency": "SAR"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "أحمد مروان",
+      "url": "https://ahmedqa.com/"
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "هل تُرفع صور منتجاتي إلى أي خادم؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "لا. كل عمليات القص وتغيير المقاس والضغط تتم 100% داخل متصفحك باستخدام Web Workers و OffscreenCanvas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "كيف يعمل وضع التقريب الذكي (Smart Pad) لأمازون ونون؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يكتشف حدود المنتج تلقائياً عبر تحليل البكسلات المحيطة، يزيل الفراغ الزائد، ثم يضع المنتج في المركز ليملأ 85% من الإطار على خلفية بيضاء نقية #FFFFFF."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ماذا يحدث إذا كان اسم الصورة بالعربية؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "تحوّل الأداة الاسم تلقائياً إلى صيغة آمنة (Slug) خالية من التشكيل والرموز مع إبقاء الأحرف العربية والأرقام اللاتينية ومقاس الصورة."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هل تدعم الأداة ضغط حجم الملف حسب شروط المنصة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نعم، تراقب الأداة الحد الأقصى للحجم (مثل 5MB في سلة وزد) وتخفض الجودة تدريجياً حتى 0.7 عند الحاجة."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

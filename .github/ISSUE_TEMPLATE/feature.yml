@@ -1,0 +1,12 @@
+name: اقتراح ميزة أو مقاس / Feature or Preset Request
+description: اقتراح إضافة منصة جديدة أو ميزة للأداة / Suggest a new marketplace preset or feature
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: تفاصيل الاقتراح / Proposal Details
+      description: إن كان الاقتراح مقاس منصة، يرجى إرفاق الرابط الرسمي للتوثيق / Include official documentation URL if requesting a preset.
+    validations:
+      required: true
