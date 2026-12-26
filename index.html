@@ -92,7 +92,21 @@
   </script>
 </head>
 <body>
-  <div id="app"></div>
+  <div id="app">
+    <!-- Readable without JavaScript; the app replaces it on start. Keep in sync with src/i18n/ar.json. -->
+    <main class="container">
+      <h1 class="brand-title">مقاسات صور المتاجر</h1>
+      <section class="info-section">
+        <h2 class="panel-title">الأسئلة الشائعة</h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>هل تُرفع صور منتجاتي إلى أي خادم؟</summary><p>لا. كل عمليات القص وتغيير المقاس والضغط تتم 100% داخل متصفحك باستخدام Web Workers و OffscreenCanvas.</p></details>
+          <details class="faq-item"><summary>كيف يعمل وضع التقريب الذكي (Smart Pad) لأمازون ونون؟</summary><p>يكتشف حدود المنتج تلقائياً عبر تحليل البكسلات المحيطة، يزيل الفراغ الزائد، ثم يضع المنتج في المركز ليملأ 85% من الإطار على خلفية بيضاء نقية #FFFFFF.</p></details>
+          <details class="faq-item"><summary>ماذا يحدث إذا كان اسم الصورة بالعربية؟</summary><p>تحوّل الأداة الاسم تلقائياً إلى صيغة آمنة (Slug) خالية من التشكيل والرموز مع إبقاء الأحرف العربية والأرقام اللاتينية ومقاس الصورة.</p></details>
+          <details class="faq-item"><summary>هل تدعم الأداة ضغط حجم الملف حسب شروط المنصة؟</summary><p>نعم، تراقب الأداة الحد الأقصى للحجم (مثل 5MB في سلة وزد) وتخفض الجودة تدريجياً حتى 0.7 عند الحاجة.</p></details>
+        </div>
+      </section>
+    </main>
+  </div>
   <script type="module" src="/src/main.ts"></script>
 </body>
 </html>
